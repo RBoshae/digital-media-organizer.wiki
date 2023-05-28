@@ -1,5 +1,3 @@
-# PlexMediaOrganizer
-
 ## Purpose
 
 The purpose of the PlexMediaOrganizer is to streamline the process of organizing your media files for use with Plex Media Server. With an ever-growing library of files, it can be a daunting task to ensure that your media is properly organized and that Plex can easily and correctly identify and catalog it.
